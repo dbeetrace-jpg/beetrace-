@@ -1,0 +1,15 @@
+*{
+    background-image: url("2021-BMW-M4-Competition-007-2160.jpg");
+   .about-content{
+    background: rgba(0,0,0,0.5); /* dark transparent background */
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: fit-content;
+}
+}
+p{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size: medium;
+    
+}
